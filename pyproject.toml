@@ -1,0 +1,6 @@
+[project]
+name = "readam-lab"
+version = "0.1.0"
+description = "Toy simulation of ReAdam: scale-normalized Adam state for low-bit quantization (U quantized on hybrid levels, scale Adafactor-factored)"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
